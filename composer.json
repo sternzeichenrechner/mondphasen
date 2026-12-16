@@ -1,0 +1,32 @@
+{
+    "name": "sternzeichenrechner/mondphasen",
+    "description": "Mondphasen 2020 bis 2035 für PHP: Neumond, Viertel und Vollmond mit Uhrzeit in deiner Zeitzone, dazu die Phase jedes Kalendertags. Ohne Netzzugriff und ohne Abhängigkeiten.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["mondphasen", "mondkalender", "vollmond", "neumond", "moon-phase", "moon", "calendar", "astronomy"],
+    "homepage": "https://sternzeichenrechner.de/mondkalender-2027",
+    "support": {
+        "email": "support@sternzeichenrechner.de",
+        "docs": "https://sternzeichenrechner.de/methodik",
+        "source": "https://github.com/sternzeichenrechner/mondphasen",
+        "issues": "https://github.com/sternzeichenrechner/mondphasen/issues"
+    },
+    "authors": [
+        {
+            "name": "Sternzeichenrechner.de",
+            "email": "support@sternzeichenrechner.de",
+            "homepage": "https://sternzeichenrechner.de/"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sternzeichenrechner\\Mondphasen\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
